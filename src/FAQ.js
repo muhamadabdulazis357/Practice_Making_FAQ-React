@@ -39,7 +39,9 @@ const FAQ = () => {
               aria-expanded={openIndex === index}
             >
               <span className="faq-number">
-                {String(index + 1).padStart(2, "0")}
+                {index + 1 < 10
+                  ? String(index + 1).padStart(2, "0")
+                  : String(index + 1)}
               </span>
               <span className="faq-text">{item.question}</span>
               <span className="faq-toggle">
